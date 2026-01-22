@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Friday Date Itinerary</title>
+  <meta name="description" content="Friday night itinerary for Sydney & KJ." />
+  <style>
+    :root{
+      --bg:#0b0b10;
+      --card:#141421;
+      --muted:#a7a7b7;
+      --text:#f3f3f7;
+      --accent:#7c5cff;
+      --accent2:#20c997;
+      --border:rgba(255,255,255,.08);
+      --shadow:0 14px 40px rgba(0,0,0,.35);
+      --radius:18px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;
+      background:
+        radial-gradient(1000px 500px at 20% 0%, rgba(124,92,255,.22), transparent 60%),
+        radial-gradient(800px 500px at 90% 10%, rgba(32,201,151,.16), transparent 55%),
+        var(--bg);
+      color:var(--text);
+    }
+    .wrap{max-width:960px;margin:auto;padding:24px}
+    header{display:flex;flex-direction:column;gap:10px}
+    h1{margin:0;font-size:28px}
+    .sub{color:var(--muted)}
+    .pillrow{display:flex;flex-wrap:wrap;gap:8px}
+    .pill{border:1px solid var(--border);padding:6px 10px;border-radius:999px;font-size:12px;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:1.2fr .8fr;gap:16px;margin-top:20px}
+    @media(max-width:800px){.grid{grid-template-columns:1fr}}
+    .card{
+      background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.02));
+      border:1px solid var(--border);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow)
+    }
+    .card h2{margin:0;padding:16px;font-size:16px}
+    .content{padding:0 16px 16px}
+    .timeline{list-style:none;padding:0;margin:0}
+    .item{display:grid;grid-template-columns:90px 1fr;gap:12px;padding:12px 0}
+    .item:not(:last-child){border-bottom:1px dashed rgba(255,255,255,.1)}
+    .time{font-weight:700}
+    .where{color:var(--muted);font-size:13px}
+    footer{margin-top:20px;color:var(--muted);font-size:12px;text-align:center}
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Friday Night Itinerary ✨</h1>
+      <div class="pillrow">
+        <div class="pill"><strong>Date:</strong> Friday, January 23, 2026</div>
+        <div class="pill"><strong>Start:</strong> 7:30 PM</div>
+        <div class="pill"><strong>Vibe:</strong> Cute • Chill • Smooth</div>
+        <div class="pill"><strong>Dress:</strong> Comfortable & Sexy</div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <section class="card">
+        <h2>Schedule</h2>
+        <div class="content">
+          <ul class="timeline">
+            <li class="item">
+              <div class="time">7:30 PM</div>
+              <div>
+                <div>Dinner at <strong>Spicy Mango</strong></div>
+                <div class="where">New Orleans • no rushing, just vibes</div>
+              </div>
+            </li>
+
+            <li class="item">
+              <div class="time">After</div>
+              <div>
+                <div>THC Beverage Bar</div>
+                <div class="where">Frenchmen Street • relaxed & fun</div>
+              </div>
+            </li>
+
+            <li class="item">
+              <div class="time">Whenever</div>
+              <div>
+                <div>Optional adventure</div>
+                <div class="where">
+                  Everything is optional — we can always go somewhere else if the vibe shifts.
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <aside class="card">
+        <h2>Notes</h2>
+        <div class="content">
+          <p>No strict end time. Backup plans exist, but we probably won’t need them.</p>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      Made just for Friday.
+    </footer>
+  </div>
+</body>
+</html>
